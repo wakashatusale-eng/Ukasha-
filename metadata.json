@@ -1,0 +1,6 @@
+{
+  "name": "Zancen Hikima",
+  "description": "An interactive Hausa Words of Wisdom explorer and card generator. Discover beautiful proverbs, understand their deep meanings, and generate visually stunning cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
